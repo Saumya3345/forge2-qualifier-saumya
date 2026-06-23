@@ -1,11 +1,22 @@
 # Agent Log
 
-Created GitHub repository.
-Created Slack workspace.
-Configured Slack bot.
-Configured OpenClaw.
-Built React Kanban board.
-Deployed application on Vercel.
+Human:
+Build a Kanban Board.
+
+OpenClaw:
+Configured project setup.
+
+Human:
+Create React frontend.
+
+OpenClaw:
+Generated React Kanban board.
+
+Human:
+Deploy application.
+
+OpenClaw:
+Application deployed on Vercel.
 
 Result:
-Working Kanban board application.
+Working Kanban board available online.
